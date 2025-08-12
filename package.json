@@ -1,0 +1,8 @@
+{
+  "name": "kurdistan-fines-cordova",
+  "version": "1.0.0",
+  "description": "Cordova wrapper for Kurdistan traffic fines web app",
+  "scripts": {
+    "build-android": "cordova build android"
+  }
+}

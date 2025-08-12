@@ -1,0 +1,42 @@
+/* ساده، شبیه قالب‌های مینیمال */
+:root{
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --accent:#1a73e8;
+  --text:#111827;
+}
+*{box-sizing:border-box;font-family:Tahoma,Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.35}
+.topbar{background:linear-gradient(90deg,#1e293b,#0f172a);color:white;padding:18px 16px}
+.topbar h1{margin:0;font-size:20px}
+.topbar .subtitle{margin:6px 0 0;color:#d1d5db;font-size:13px}
+.container{max-width:980px;margin:18px auto;padding:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-bottom:18px}
+.card{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.card h2{margin:0 0 8px}
+.card p{margin:0 0 12px;color:#374151}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}
+button{cursor:pointer;padding:8px 10px;border-radius:8px;border:1px solid rgba(15,23,42,0.07);background:white}
+button.open-site{background:linear-gradient(90deg,var(--accent),#2563eb);color:white;border:none}
+button.embed-site{background:transparent}
+.ranking{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+.ranking h3{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0}
+.city-input{background:#fbfdff;padding:8px;border-radius:8px;border:1px solid #eef2ff}
+.city-input h4{margin:0 0 6px;font-size:15px}
+.city-input label{display:block;font-size:13px;margin:6px 0}
+.city-input input{width:100%;padding:6px;border-radius:6px;border:1px solid #e6edf8}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.controls label{font-size:13px}
+#compute{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:8px}
+.results{margin-top:12px;padding:10px;background:#fffefb;border-radius:8px;border:1px solid #f2e7d9}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:flex;align-items:center;justify-content:center;padding:20px}
+.modal-content{background:white;padding:8px;border-radius:10px;max-width:1000px;width:100%;max-height:90vh;overflow:auto;position:relative}
+.close{position:absolute;right:8px;top:6px;border:none;background:transparent;font-size:22px}
+.iframe-wrap{height:70vh}
+.iframe-wrap iframe{width:100%;height:100%;border:0}
+.modal-note{font-size:13px;color:#374151;padding:8px}
+.footer{text-align:center;margin:18px 0;color:#6b7280;font-size:13px}
+@media (max-width:520px){
+  .controls{flex-direction:column;align-items:stretch}
+}

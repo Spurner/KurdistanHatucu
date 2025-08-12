@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>جرایم رانندگی — داشبورد کردستان</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>داشبورد جرایم رانندگی — کردستان</h1>
+    <p class="subtitle">نسخهٔ ساده — قالب شبیه MIT Invest app. سه شهر: دهوک، هه‌ولێر، سلێمانی</p>
+  </header>
+
+  <main class="container">
+    <section class="cards">
+      <article class="card" data-city="Duhok">
+        <h2>دهوک</h2>
+        <p>سایت رسمی استعلام: dtp.moi.gov.krd</p>
+        <div class="buttons">
+          <button class="open-site" data-url="https://dtp.moi.gov.krd/fines_form.php">باز کردن سایت رسمی</button>
+          <button class="embed-site" data-url="https://dtp.moi.gov.krd/fines_form.php">نمایش در پنجرهٔ داخلی</button>
+        </div>
+      </article>
+
+      <article class="card" data-city="Erbil">
+        <h2>هه‌ولێر (اربیل)</h2>
+        <p>سایت رسمی استعلام: htp.moi.gov.krd</p>
+        <div class="buttons">
+          <button class="open-site" data-url="https://htp.moi.gov.krd/fines_form.php">باز کردن سایت رسمی</button>
+          <button class="embed-site" data-url="https://htp.moi.gov.krd/fines_form.php">نمایش در پنجرهٔ داخلی</button>
+        </div>
+      </article>
+
+      <article class="card" data-city="Sulaymaniyah">
+        <h2>سلێمانی (سلیمانیه)</h2>
+        <p>سایت رسمی استعلام: sultraffic.com</p>
+        <div class="buttons">
+          <button class="open-site" data-url="https://www.sultraffic.com/fines">باز کردن سایت رسمی</button>
+          <button class="embed-site" data-url="https://www.sultraffic.com/fines">نمایش در پنجرهٔ داخلی</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="ranking">
+      <h3>محاسبه و رتبه‌بندی شهرها (نمونه)</h3>
+      <p class="hint">برای رتبه‌بندی سریع، سه معیار وارد کنید: میانگین مبلغ، تعداد جریمه‌ها (نسبتی)، و سهم جریمه‌های سنگین (%) — سپس <strong>محاسبه</strong> را بزنید.</p>
+
+      <div class="grid">
+        <div class="city-input">
+          <h4>دهوک</h4>
+          <label>میانگین مبلغ: <input type="number" class="avg" value="100"></label>
+          <label>تعداد جریمه (مقیاس): <input type="number" class="count" value="200"></label>
+          <label>درصد جرائم سنگین: <input type="number" class="severe" value="10"></label>
+        </div>
+
+        <div class="city-input">
+          <h4>هه‌ولێر</h4>
+          <label>میانگین مبلغ: <input type="number" class="avg" value="120"></label>
+          <label>تعداد جریمه (مقیاس): <input type="number" class="count" value="180"></label>
+          <label>درصد جرائم سنگین: <input type="number" class="severe" value="15"></label>
+        </div>
+
+        <div class="city-input">
+          <h4>سلێمانی</h4>
+          <label>میانگین مبلغ: <input type="number" class="avg" value="90"></label>
+          <label>تعداد جریمه (مقیاس): <input type="number" class="count" value="250"></label>
+          <label>درصد جرائم سنگین: <input type="number" class="severe" value="8"></label>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label>وزن‌ها — میانگین مبلغ: <input type="number" id="w-avg" value="0.4" step="0.1"></label>
+        <label>تعداد: <input type="number" id="w-count" value="0.35" step="0.05"></label>
+        <label>جرائم سنگین: <input type="number" id="w-sev" value="0.25" step="0.05"></label>
+        <button id="compute">محاسبه رتبه</button>
+      </div>
+
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- iframe modal -->
+  <div id="iframeModal" class="modal" hidden>
+    <div class="modal-content">
+      <button id="closeModal" class="close">×</button>
+      <div id="iframeContainer" class="iframe-wrap">
+        <!-- iframe injected here -->
+      </div>
+      <p class="modal-note">اگر صفحه به دلیل تنظیمات سایت نمایش داده نشد، روی «باز کردن در تب جدید» کلیک کنید.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <small>پروتوتایپ رایگان — برای استفاده مسئولیتِ بررسی قوانین سایت‌های مرجع (robots.txt و Terms) با شماست.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
